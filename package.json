@@ -1,0 +1,57 @@
+{
+  "name": "next-bus-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Next-Bus UK: search UK bus stops, check live departures, timetables, routes, fares, and disruptions across Great Britain.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "next-bus-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/add-shebang.mjs",
+    "start": "node dist/index.js",
+    "start:http": "node dist/http.js",
+    "test": "node test/security-test.mjs && node test/stdio-test.mjs && node test/http-test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "uk-bus",
+    "bus-times",
+    "public-transport",
+    "tfl",
+    "gtfs",
+    "next-bus"
+  ],
+  "homepage": "https://next-bus.uk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/will7am88/next-bus-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/will7am88/next-bus-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "uk.next-bus/next-bus-mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "express": "^4.22.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

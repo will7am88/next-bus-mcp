@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.next-bus/next-bus-mcp",
+  "title": "Next-Bus UK",
+  "description": "Live UK bus departures, stop search, timetables, routes, fares, and disruptions via Next-Bus.uk.",
+  "version": "0.1.0",
+  "websiteUrl": "https://next-bus.uk",
+  "repository": {
+    "url": "https://github.com/will7am88/next-bus-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://next-bus.uk/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://next-bus.uk/mcp"
+    }
+  ]
+}
